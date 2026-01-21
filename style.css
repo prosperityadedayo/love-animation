@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: black;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#textBox {
+  position: absolute;
+  bottom: 8%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+#text {
+  color: #ff0033;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  text-shadow:
+    0 0 6px #ff0033,
+    0 0 12px #ff0033,
+    0 0 18px #ff0033;
+}
+
+.rose {
+  position: fixed;
+  top: -40px;
+  font-size: 24px;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
